@@ -6,6 +6,7 @@
 * DB - Table 관계 [http://www.dbguide.net/db.db?cmd=view&boardUid=12851&boardConfigUid=9&categoryUid=216&boardIdx=40&boardStep=1](http://www.dbguide.net/db.db?cmd=view&boardUid=12851&boardConfigUid=9&categoryUid=216&boardIdx=40&boardStep=1)
 * DB - 용어정리 [http://ra2kstar.tistory.com/24](http://ra2kstar.tistory.com/24)
 * DB - JOIN [http://warmz.tistory.com/276](http://warmz.tistory.com/276)
+* DB - 동일 서버내의 다른 DB table JOIN [http://www.devpia.com/MAEUL/Contents/Detail.aspx?BoardID=47&MAEULNo=19&no=295362&ref=295353](http://www.devpia.com/MAEUL/Contents/Detail.aspx?BoardID=47&MAEULNo=19&no=295362&ref=295353)
 
 # Useful page
 ### Pick color from image file
