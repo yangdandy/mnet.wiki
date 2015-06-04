@@ -7,6 +7,7 @@
 * DB - 용어정리 [http://ra2kstar.tistory.com/24](http://ra2kstar.tistory.com/24)
 * DB - JOIN [http://warmz.tistory.com/276](http://warmz.tistory.com/276)
 * DB - 동일 서버내의 다른 DB table JOIN [http://www.devpia.com/MAEUL/Contents/Detail.aspx?BoardID=47&MAEULNo=19&no=295362&ref=295353](http://www.devpia.com/MAEUL/Contents/Detail.aspx?BoardID=47&MAEULNo=19&no=295362&ref=295353)
+* DB - FOR LOOP [http://www.techonthenet.com/sql_server/loops/for_loop.php](http://www.techonthenet.com/sql_server/loops/for_loop.php)
 
 # Useful page
 ### Pick color from image file
