@@ -3,6 +3,7 @@
 [http://lesstif.com/pages/viewpage.action?pageId=14745616](http://lesstif.com/pages/viewpage.action?pageId=14745616)
 
 # Intern Project
+* DB - MSDN Reference [https://msdn.microsoft.com/ko-kr/library/jj590844.aspx](https://msdn.microsoft.com/ko-kr/library/jj590844.aspx)
 * DB - Table 관계 [http://www.dbguide.net/db.db?cmd=view&boardUid=12851&boardConfigUid=9&categoryUid=216&boardIdx=40&boardStep=1](http://www.dbguide.net/db.db?cmd=view&boardUid=12851&boardConfigUid=9&categoryUid=216&boardIdx=40&boardStep=1)
 * DB - 용어정리 [http://ra2kstar.tistory.com/24](http://ra2kstar.tistory.com/24)
 * DB - JOIN [http://warmz.tistory.com/276](http://warmz.tistory.com/276)
