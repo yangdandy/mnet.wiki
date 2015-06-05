@@ -10,6 +10,7 @@
 * DB - 동일 서버내의 다른 DB table JOIN [http://www.devpia.com/MAEUL/Contents/Detail.aspx?BoardID=47&MAEULNo=19&no=295362&ref=295353](http://www.devpia.com/MAEUL/Contents/Detail.aspx?BoardID=47&MAEULNo=19&no=295362&ref=295353)
 * DB - FOR LOOP [http://www.techonthenet.com/sql_server/loops/for_loop.php](http://www.techonthenet.com/sql_server/loops/for_loop.php)
 * DB - GROUP BY [http://www.webmadang.net/database/database.do?action=read&boardid=4001&page=2&seq=5](http://www.webmadang.net/database/database.do?action=read&boardid=4001&page=2&seq=5)
+* DB - 특정 문자열이 포함된 DATA 검색[http://gap85.tistory.com/78](http://gap85.tistory.com/78)
 
 # Useful page
 ### Pick color from image file
