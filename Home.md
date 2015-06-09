@@ -14,6 +14,7 @@
 * DB - 저장 프로시저 [https://msdn.microsoft.com/ko-kr/library/ms345415.aspx](https://msdn.microsoft.com/ko-kr/library/ms345415.aspx)
 * DB - NULL, IS NOT NULL, ... [https://mariadb.com/kb/en/mariadb/is-not-null/](https://mariadb.com/kb/en/mariadb/is-not-null/)
 * DB - insert into 다음 values 대신 select [http://www.w3schools.com/sql/sql_insert_into_select.asp](http://www.w3schools.com/sql/sql_insert_into_select.asp)
+* DB - DATEADD[https://msdn.microsoft.com/ko-kr/library/ms186819.aspx](https://msdn.microsoft.com/ko-kr/library/ms186819.aspx)
 
 # Useful page
 ### Pick color from image file
