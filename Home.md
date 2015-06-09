@@ -12,6 +12,8 @@
 * DB - GROUP BY [http://www.webmadang.net/database/database.do?action=read&boardid=4001&page=2&seq=5](http://www.webmadang.net/database/database.do?action=read&boardid=4001&page=2&seq=5)
 * DB - 특정 문자열이 포함된 DATA 검색[http://gap85.tistory.com/78](http://gap85.tistory.com/78)
 * DB - 저장 프로시저 [https://msdn.microsoft.com/ko-kr/library/ms345415.aspx](https://msdn.microsoft.com/ko-kr/library/ms345415.aspx)
+* DB - NULL, IS NOT NULL, ... [https://mariadb.com/kb/en/mariadb/is-not-null/](https://mariadb.com/kb/en/mariadb/is-not-null/)
+
 
 # Useful page
 ### Pick color from image file
