@@ -16,6 +16,9 @@
 * DB - insert into 다음 values 대신 select [http://www.w3schools.com/sql/sql_insert_into_select.asp](http://www.w3schools.com/sql/sql_insert_into_select.asp)
 * DB - DATEADD[https://msdn.microsoft.com/ko-kr/library/ms186819.aspx](https://msdn.microsoft.com/ko-kr/library/ms186819.aspx)
 
+* mybatis - multiple databases [http://blog.idleworx.com/2010/06/initialize-mybatis-servletcontextlisten.html](http://blog.idleworx.com/2010/06/initialize-mybatis-servletcontextlisten.html)
+
+
 # Useful page
 ### Pick color from image file
 [http://www.ginifab.com/feeds/pms/pms_color_in_image.php](http://www.ginifab.com/feeds/pms/pms_color_in_image.php)
