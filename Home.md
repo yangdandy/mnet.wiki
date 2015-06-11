@@ -18,7 +18,7 @@
 
 * mybatis - multiple databases [http://blog.idleworx.com/2010/06/initialize-mybatis-servletcontextlisten.html](http://blog.idleworx.com/2010/06/initialize-mybatis-servletcontextlisten.html)
 
-*CSS tutorial [http://ko.learnlayout.com/](http://ko.learnlayout.com/)
+* CSS tutorial [http://ko.learnlayout.com/](http://ko.learnlayout.com/)
 
 # Useful page
 ### Pick color from image file
