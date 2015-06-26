@@ -24,6 +24,8 @@
 
 *Spring base package[http://snoopy81.tistory.com/276](http://snoopy81.tistory.com/276)
 *Spring bean declare[http://crunchify.com/spring-mvc-how-to-declare-a-bean-in-spring-application/](http://crunchify.com/spring-mvc-how-to-declare-a-bean-in-spring-application/)
+
+
 # Useful page
 ### Pick color from image file
 [http://www.ginifab.com/feeds/pms/pms_color_in_image.php](http://www.ginifab.com/feeds/pms/pms_color_in_image.php)
